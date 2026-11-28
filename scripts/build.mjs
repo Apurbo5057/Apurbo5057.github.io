@@ -87,11 +87,6 @@ const pubs = [
     authors: [[ME_AUTH, 1], 'Md. Saidur Rahman'],
     venueFull: 'Undergraduate thesis, Department of CSE, BUET (October 2026)',
     fig: 'chordal-thesis.webp', links: [] },
-  { id: 'rigan2027fakeobject', year: 2026, venue: 'CVPR 2027', type: 'Conference', color: 'bg-accent text-white dark:text-paper', status: 'Under review',
-    title: 'Which Object Is Fake? Removing Shortcuts from Object-Level AI-Generated Image Detection',
-    authors: ['Md. Mahedi Hasan Rigan', [ME_AUTH, 1], 'Md. Olid Hasan Bhuiyan', 'Towhidul Islam'],
-    venueFull: 'Submitted to the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2027',
-    links: [] },
 ];
 
 const industry = [
