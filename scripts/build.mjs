@@ -51,7 +51,6 @@ const research = [
 
 const affiliations = [
   { abbr: 'BUET', logo: 'buet.svg', url: 'https://cse.buet.ac.bd/', name: 'Bangladesh University of Engineering and Technology', dates: 'Nov 2022 - Present', role: 'B.Sc. in Computer Science and Engineering (Level-4)', sub: 'Advisor: Dr. Atif Hasan Rahman' },
-  { abbr: 'SRBD', logo: 'samsung.png', url: 'https://research.samsung.com/srbd', name: 'Samsung R&D Institute Bangladesh', dates: 'Dec 2025 - Sep 2026', role: 'Research collaboration (CSE-450 Capstone)', sub: 'Smart-glasses AI' },
   { abbr: 'NDC', logo: 'ndc.svg', url: '', name: 'Notre Dame College', dates: 'Jul 2019 - Dec 2021', role: 'Higher Secondary Certificate, GPA 5.00/5.00', sub: 'Dhaka, Bangladesh' },
 ];
 
