@@ -106,7 +106,7 @@ const researchExp = [
   {
     abbr: 'BUET', logo: 'buet.svg', title: 'Undergraduate Thesis', range: 'Jun 2026 - Present',
     org: 'Prescribed Degree Distributions in Chordal Graphs of Bounded Clique Number', orgUrl: 'https://saidurrahman.buet.ac.bd/', place: 'BUET, Dhaka', current: true,
-    sub: 'Supervisor: Dr. Md. Saidur Rahman, Professor, Dept. of CSE',
+    sub: 'Graph Drawing and Information Visualization Laboratory, BUET · Supervisor: Dr. Md. Saidur Rahman, Professor, Dept. of CSE',
     bullets: [
       'Exactly characterised which degree distributions are achievable by <strong class="font-semibold text-ink">chordal graphs of bounded clique number</strong>, and showed the same condition holds for <em>k</em>-degenerate, bounded-treewidth and bounded-pathwidth graphs.',
       'Designed a <strong class="font-semibold text-ink">linear-time generator</strong> that outputs chordal graphs with a prescribed degree distribution (with a perfect elimination order as certificate); for power laws it attains the <strong class="font-semibold text-ink">optimal convergence rate</strong> with no degree cut-off.',
